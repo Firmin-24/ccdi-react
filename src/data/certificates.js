@@ -31,7 +31,7 @@ const scientificParticipants = [
   ['Elie Kayumba', 'Computer'],
   ['Elisee Kizabi', 'Energy system'],
   ['Chris Kyoni Lupela', 'Mechanics'],
-  ['German Ngelwa', 'Relations International'],
+  ['German Ngelwa', 'Relations internationales'],
   ['Jean Robert Kalwene', 'Agriculture'],
   ['Sophonie Budju', 'Medicine'],
   ['Elisee Kizabi', 'Economics'],

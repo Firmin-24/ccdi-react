@@ -9,13 +9,14 @@ export default function CertificateStep({ participant: p, onBackToResults, onNew
   const ev = certificateEvents[p.eventId] || fallbackEvents['table-ronde'];
   const qrValue = `${window.location.origin}${window.location.pathname}#/certificats?reference=${encodeURIComponent(p.reference)}`;
   const scientific = p.category === 'scientific';
+  const usesCongoWording = ['CCDI-TR-2026-R-001', 'CCDI-TR-2026-S-001', 'CCDI-TR-2026-S-005'].includes(p.reference);
   const title = scientific ? 'CERTIFICAT DE CONTRIBUTION SCIENTIFIQUE' : 'CERTIFICAT DE RECONNAISSANCE';
   const body = scientific
     ? `En reconnaissance de son expertise et de sa contribution intellectuelle en qualité de représentant(e) du domaine de ${p.domain || '[DOMAINE]'} lors de la Table ronde de l’élite congolaise, tenue le 17 décembre 2026 à Cyprus International University.`
     : 'En reconnaissance de son engagement, de son dévouement et de sa contribution remarquable au sein du comité d’organisation de la Table ronde de l’élite congolaise.';
   const secondParagraph = scientific
-    ? 'Le CCDI-CIU salue son apport scientifique, son engagement et sa participation à la réflexion interdisciplinaire sur les enjeux et les perspectives d’avenir de la République du Congo.'
-    : 'Le présent certificat témoigne de la reconnaissance du CCDI-CIU pour son implication dans la réalisation de cette initiative scientifique et interdisciplinaire, consacrée à la réflexion sur l’avenir démocratique du Congo.';
+    ? `Le CCDI-CIU salue son apport scientifique, son engagement et sa participation à la réflexion interdisciplinaire sur les enjeux et les perspectives d’avenir ${usesCongoWording ? 'du Congo' : 'de la République du Congo'}.`
+    : `Le présent certificat témoigne de la reconnaissance du CCDI-CIU pour son implication dans la réalisation de cette initiative scientifique et interdisciplinaire, consacrée à la réflexion sur l’avenir ${usesCongoWording ? 'du Congo' : 'démocratique du Congo'}.`;
 
   return (
     <>
