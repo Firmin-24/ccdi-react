@@ -1,0 +1,7 @@
+node_modules
+dist
+.DS_Store
+certificates-export-*.png
+certificates-all.pdf
+certificate-test.png
+src/assets/images/certificate-template.pdf

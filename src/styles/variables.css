@@ -1,0 +1,10 @@
+/* Design tokens — change the brand colours here */
+:root {
+  --bg: #f0f0e6;      /* page background */
+  --ink: #000000;     /* text colour (black) */
+  --card: #fff; --field: #f8f8f3; --mut: #5b6159; --line: #d3d2c6;
+  --acc: #92c9ff; --acc-ink: #0d1b2a; --grn: #1d4a36; --soft: #dfe8dc; --foot: #000;
+  --font-body: Manrope, system-ui, sans-serif; --font-head: 'Bricolage Grotesque', Manrope, sans-serif;
+  padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+/* No dark-mode override: the site always uses the colours above. */

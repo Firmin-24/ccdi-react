@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "id": "table-ronde",
+      "nameLabel": "Nom de l’événement",
+      "name": "Table ronde de l’élite congolaise",
+      "venue": "CIU Conference Hall",
+      "date": "December 17, 2026",
+      "isoDate": "2026-12-17",
+      "host": "CCDI Team",
+      "image": "/events/e1.jpg"
+    }
+  ],
+  "certificateEvents": {
+    "table-ronde": {
+      "id": "table-ronde",
+      "name": "Table ronde de l’élite congolaise",
+      "date": "17 décembre 2026",
+      "venue": "Cyprus International University",
+      "code": "TR",
+      "year": 2026
+    }
+  },
+  "participants": [
+    {"name":"FLAVIEN MONDELE MOSUMBE","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-001"},
+    {"name":"GRACE KISONGA MULONGO","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-002"},
+    {"name":"KERENE MUSAU RUBUZ","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-003"},
+    {"name":"SYLVA WA BABZA KIBWE","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-004"},
+    {"name":"KHEREN KONDONGA YAKOY","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-005"},
+    {"name":"ISAAC KABALE ILUNGA","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-006"},
+    {"name":"YVES PUNGU","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-007"},
+    {"name":"TABITHA BAKUTU ISANJOLA","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-008"},
+    {"name":"FRANCESCA MWEPU DIASIKILA","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-009"},
+    {"name":"BEATRICE BINTI","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-010"},
+    {"name":"ELIEL TSHIMBALANGA","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-011"},
+    {"name":"EXAUCE ETAY NKOY","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-012"},
+    {"name":"DAVID ISHONGO","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-013"},
+    {"name":"FIRMIN PUNGU","eventId":"table-ronde","category":"recognition","reference":"CCDI-TR-2026-R-014"},
+    {"name":"Ben Antoine Manongi","eventId":"table-ronde","category":"scientific","domain":"Computer","reference":"CCDI-TR-2026-S-001"},
+    {"name":"Elie Kayumba","eventId":"table-ronde","category":"scientific","domain":"Computer","reference":"CCDI-TR-2026-S-002"},
+    {"name":"Elisee Kizabi","eventId":"table-ronde","category":"scientific","domain":"Energy system","reference":"CCDI-TR-2026-S-003"},
+    {"name":"Chris Kyoni Lupela","eventId":"table-ronde","category":"scientific","domain":"Mechanics","reference":"CCDI-TR-2026-S-004"},
+    {"name":"German Ngelwa","eventId":"table-ronde","category":"scientific","domain":"Relations","reference":"CCDI-TR-2026-S-005"},
+    {"name":"Jean Robert Kalwene","eventId":"table-ronde","category":"scientific","domain":"Agriculture","reference":"CCDI-TR-2026-S-006"},
+    {"name":"Sophonie Budju","eventId":"table-ronde","category":"scientific","domain":"Medicine","reference":"CCDI-TR-2026-S-007"},
+    {"name":"Elisee Kizabi","eventId":"table-ronde","category":"scientific","domain":"Economics","reference":"CCDI-TR-2026-S-008"},
+    {"name":"Audrine Madika","eventId":"table-ronde","category":"scientific","domain":"Architecture","reference":"CCDI-TR-2026-S-009"},
+    {"name":"Melissa Syahera","eventId":"table-ronde","category":"scientific","domain":"International Relations","reference":"CCDI-TR-2026-S-010"},
+    {"name":"Moise Omadimba Losasa","eventId":"table-ronde","category":"scientific","domain":"Architecture","reference":"CCDI-TR-2026-S-011"},
+    {"name":"Heritier Alfani","eventId":"table-ronde","category":"scientific","domain":"Architecture","reference":"CCDI-TR-2026-S-012"},
+    {"name":"Fabien Alimasi Yamba","eventId":"table-ronde","category":"scientific","domain":"Economics & Finance","reference":"CCDI-TR-2026-S-013"},
+    {"name":"Benjamin Josue","eventId":"table-ronde","category":"scientific","domain":"International Law","reference":"CCDI-TR-2026-S-014"},
+    {"name":"Grace Kelekele Iteku","eventId":"table-ronde","category":"scientific","domain":"International Law","reference":"CCDI-TR-2026-S-015"},
+    {"name":"Jeannette Mayumba Ilunga","eventId":"table-ronde","category":"scientific","domain":"International Law","reference":"CCDI-TR-2026-S-016"},
+    {"name":"Larissa Kembe","eventId":"table-ronde","category":"scientific","domain":"International Law","reference":"CCDI-TR-2026-S-017"},
+    {"name":"Sublime Bulueme","eventId":"table-ronde","category":"scientific","domain":"International Law","reference":"CCDI-TR-2026-S-018"}
+  ]
+}

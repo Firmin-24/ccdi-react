@@ -1,0 +1,16 @@
+.hero{text-align:right;padding:48px 24px 30px}.hero h1{font-size:clamp(38px,6.5vw,64px);font-weight:600;margin-left:auto;max-width:9.5em}.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{max-width:470px;margin:20px 0 26px auto;color:var(--mut);font-size:15px}
+.logos{display:flex;justify-content:center;gap:90px;margin-top:44px;flex-wrap:wrap}.logos img{height:72px;width:auto}
+.car{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}.car::-webkit-scrollbar{display:none}
+.mc{flex:0 0 calc(25% - 15px);scroll-snap-align:start;background:var(--card);border-radius:16px;overflow:hidden;text-align:center;padding-bottom:14px}
+.mc img{width:100%;aspect-ratio:1/.9;object-fit:cover;display:block}.mc h3{font:500 14px var(--font-body);text-transform:uppercase;margin:12px 0 2px}.mc p{margin:0;font-size:11px;color:var(--mut)}.mc small{font-size:10px;color:var(--mut)}
+.ctl{display:flex;justify-content:center;align-items:center;gap:10px;margin-top:22px}.ctl button{width:34px;height:34px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);cursor:pointer;font-size:16px}
+.dots{display:flex;gap:6px}.dot{width:6px;height:6px;border-radius:50%;background:var(--line)}.dot.on{background:var(--ink)}
+.evs{display:grid;grid-template-columns:1fr 1fr;gap:28px}.ev{display:flex;background:var(--card);border-radius:18px;overflow:hidden;min-height:260px}.ev img{width:46%;object-fit:cover}
+.ev>div{padding:22px;font-size:15px;display:flex;flex-direction:column;justify-content:center}.ev small{color:var(--mut);font-size:11px;margin-top:12px}.ev b{font:500 17px var(--font-head)}.ev a{color:var(--grn);font-size:12px;margin-top:16px}
+.nl{display:flex;max-width:400px;margin:0 auto;border-radius:999px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.nl input{flex:1;border:0;padding:13px 18px;background:none;color:var(--ink);font:inherit;min-width:0}.nl button{border:0;background:var(--ink);color:var(--bg);padding:0 24px;font:inherit;cursor:pointer}
+.nl-done{padding:13px;text-align:center;flex:1}
+@media(max-width:900px){.mc{flex-basis:calc(50% - 10px)}.evs{grid-template-columns:1fr}}
+@media(max-width:760px){.hero{text-align:left}.hero h1,.hero p{margin-left:0}}
+@media(max-width:480px){.mc{flex-basis:80%}}
