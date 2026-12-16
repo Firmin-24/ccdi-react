@@ -27,11 +27,11 @@ const recognitionNames = [
 ];
 
 const scientificParticipants = [
-  ['Ben Antoine Manongi', 'Computer'],
+  ['Ben Antoine Manongi', 'Génie Informatique'],
   ['Elie Kayumba', 'Computer'],
   ['Elisee Kizabi', 'Energy system'],
   ['Chris Kyoni Lupela', 'Mechanics'],
-  ['German Ngelwa', 'Relations'],
+  ['German Ngelwa', 'Relations International'],
   ['Jean Robert Kalwene', 'Agriculture'],
   ['Sophonie Budju', 'Medicine'],
   ['Elisee Kizabi', 'Economics'],
